@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 초기 대비 추가: 네이버 로그인 SDK용 client_id, client_secret, client_name -->
+<resources>
+    <!-- 네이버 로그인: 개발자센터에서 발급한 값으로 교체 -->
+    <string name="client_id">fHC8yA0geWzDEa93utrG</string>
+    <string name="client_secret">jQgu1oEDkx</string>
+    <string name="client_name">마음봄</string>
+</resources>
